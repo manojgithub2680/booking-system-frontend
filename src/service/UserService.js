@@ -1,7 +1,7 @@
 import axios from "axios";
 
 class UserService {
-    static BASE_URL = "http://localhost:8081/api/v1";
+    static BASE_URL = "http://localhost:8080/api/v1";
 
 
     static async login(email, password) {
